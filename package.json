@@ -1,15 +1,17 @@
 {
   "name": "recruitment-management-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "A recruitment management system API built with Node.js, Express and MongoDB",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["recruitment", "api", "nodejs"],
+  "author": "Francis",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
