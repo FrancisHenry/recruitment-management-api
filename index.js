@@ -5,6 +5,8 @@ import cors from "cors";
 import dotenv from "dotenv";
 import { connectDB } from "./config/connectDB.js";
 import authRoutes from "./routes/auth.routes.js";
+import jobRoutes from "./routes/job.routes.js";
+import { errorHandler } from "./middlewares/error.handler.js";
 
 // Load environment variables
 dotenv.config();
@@ -30,9 +32,9 @@ app.get("/", (req, res) => {
 
 // Routes
 app.use("/api/v1/auth", authRoutes);
+app.use("/api/v1/jobs", jobRoutes);
 
 // Error handler
-import { errorHandler } from "./middlewares/error.handler.js";
 app.use(errorHandler);
 
 // Start server
